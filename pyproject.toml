@@ -9,11 +9,11 @@ dependencies = []
 [dependency-groups]
 dev = [
   "pre-commit==4.7.0",
-  "pystac[validation]==1.15.2",
-  "pytest==9.1.1",
+  "pystac[validation]==1.16.1",
+  "pytest==9.2.0",
 ]
 scripts = [
-  "pyyaml==6.0.3",
+  "pyyaml==6.0.4",
   "PyJWT==2.15.1",
 ]
 
